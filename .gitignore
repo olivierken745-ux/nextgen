@@ -1,0 +1,51 @@
+# Laravel / PHP
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+.env
+.env.backup
+.env.production
+.env.*.local
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+
+# Storage (runtime / uploads / logs) — keep folder structure via .gitkeep where needed
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/debugbar/*
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitkeep
+
+# Archives / dumps (never push)
+*.zip
+*.tar
+*.tar.gz
+*.sql.gz
+nextgen.zip
+env.tar.gz
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+*.log
+
+# Mix / built noise (keep committed public assets that already exist in repo tree)
+/public/mix-manifest.json.bak
